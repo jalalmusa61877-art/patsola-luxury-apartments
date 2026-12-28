@@ -1,0 +1,515 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171916">
+  <title>Patsola Apartments | Luxury Shortlets Lagos</title>
+  <meta name="description" content="Experience luxury, comfort and unforgettable good vibes at Patsola Apartments in Lagos.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announcement">
+  EXPERIENCE LUXURY • COMFORT • GOOD VIBES
+</div>
+
+<header class="header" id="home">
+  <a href="#home" class="brand">
+    <span class="brand-icon">P</span>
+    <span>
+      <strong>PATSOLA</strong>
+      <small>APARTMENTS</small>
+    </span>
+  </a>
+
+  <nav class="nav" id="mainNav">
+    <a href="#home">Home</a>
+    <a href="#apartments">Apartments</a>
+    <a href="#amenities">Amenities</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <a href="https://wa.me/2349013607766" class="nav-book">Book Now</a>
+  </nav>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<section class="hero">
+  <div class="hero-image"></div>
+
+  <div class="hero-content">
+    <span class="eyebrow">WELCOME TO PATSOLA</span>
+    <h1>Luxury Living.<br>
+      <em>Good Vibes.</em><br>
+      Unforgettable Stays.
+    </h1>
+
+    <p>
+      Discover a beautiful space where modern comfort,
+      relaxation and entertainment come together.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#apartments" class="btn btn-primary">Explore Apartments ↗</a>
+      <a href="#experience" class="btn btn-outline">Discover Our Experience</a>
+    </div>
+
+    <div class="hero-note">
+      <span class="online-dot"></span>
+      YOUR PERFECT LAGOS GETAWAY
+    </div>
+  </div>
+
+  <div class="hero-side-text">PATSOLA APARTMENTS • LAGOS • NIGERIA</div>
+</section>
+
+<section class="booking-section">
+  <div class="booking-heading">
+    <span class="eyebrow">PLAN YOUR STAY</span>
+    <h2>Find Your Perfect Stay</h2>
+  </div>
+
+  <form class="booking-bar" id="bookingSearch">
+    <div class="booking-field">
+      <label for="checkIn">CHECK IN</label>
+      <input type="date" id="checkIn">
+    </div>
+
+    <div class="booking-field">
+      <label for="checkOut">CHECK OUT</label>
+      <input type="date" id="checkOut">
+    </div>
+
+    <div class="booking-field">
+      <label for="guests">GUESTS</label>
+      <select id="guests">
+        <option value="1">1 Guest</option>
+        <option value="2" selected>2 Guests</option>
+        <option value="3">3 Guests</option>
+        <option value="4">4 Guests</option>
+        <option value="5">5 Guests</option>
+        <option value="6">6 Guests</option>
+      </select>
+    </div>
+
+    <button type="submit" class="btn btn-primary search-btn">
+      Find Apartment ↗
+    </button>
+  </form>
+</section>
+
+<section class="intro-section" id="experience">
+  <div class="intro-image-wrap">
+    <img src="images/apartment-a-1.jpg.JPG" alt="Patsola luxury apartment interior">
+    <div class="floating-label">
+      <strong>GOOD VIBES</strong>
+      <span>Start your stay here</span>
+    </div>
+  </div>
+
+  <div class="intro-content">
+    <span class="eyebrow">MORE THAN JUST A STAY</span>
+    <h2>Your Comfort.<br><em>Our Priority.</em></h2>
+    <p>
+      At Patsola Apartments, we bring together stylish
+      accommodation, modern facilities and exciting
+      entertainment to create a memorable experience.
+    </p>
+    <p>
+      Whether you're here to relax, connect with friends
+      or enjoy a special getaway, there's a place for you.
+    </p>
+    <a href="#apartments" class="text-link">DISCOVER OUR APARTMENTS ↗</a>
+  </div>
+</section>
+
+<section class="apartments-section" id="apartments">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">FIND YOUR SPACE</span>
+      <h2>Explore Our <em>Apartments</em></h2>
+      <p>Beautiful spaces designed for comfort and relaxation.</p>
+    </div>
+    <span class="collection-count">03 COLLECTIONS</span>
+  </div>
+
+  <div class="apartment-filters">
+    <button class="filter-btn active" data-filter="all">All Apartments</button>
+    <button class="filter-btn" data-filter="a">Apartment A</button>
+    <button class="filter-btn" data-filter="b">Room B</button>
+    <button class="filter-btn" data-filter="c">Short C</button>
+  </div>
+
+  <div class="apartment-grid">
+
+    <article class="apartment-card" data-category="a">
+      <div class="apartment-photo">
+        <img src="images/apartment-a-1.jpg.JPG" alt="Apartment A interior">
+        <span class="photo-tag">APARTMENT A</span>
+        <button class="heart-btn" aria-label="Add to favourites">♡</button>
+      </div>
+      <div class="apartment-info">
+        <span class="apartment-type">PATSOLA COLLECTION</span>
+        <h3>Apartment A</h3>
+        <p>Modern comfort in a beautiful setting.</p>
+        <div class="apartment-meta">
+          <span>✦ Luxury interior</span>
+          <span>✦ Relaxing stay</span>
+        </div>
+        <div class="apartment-bottom">
+          <strong>Contact for price</strong>
+          <button class="view-apartment" data-apartment="a">View Apartment ↗</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="apartment-card" data-category="b">
+      <div class="apartment-photo">
+        <img src="images/room-b-1.jpg.JPG" alt="Room B interior">
+        <span class="photo-tag">ROOM B</span>
+        <button class="heart-btn" aria-label="Add to favourites">♡</button>
+      </div>
+      <div class="apartment-info">
+        <span class="apartment-type">PATSOLA COLLECTION</span>
+        <h3>Room B</h3>
+        <p>A welcoming space for your next getaway.</p>
+        <div class="apartment-meta">
+          <span>✦ Modern comfort</span>
+          <span>✦ Stylish interior</span>
+        </div>
+        <div class="apartment-bottom">
+          <strong>Contact for price</strong>
+          <button class="view-apartment" data-apartment="b">View Apartment ↗</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="apartment-card" data-category="c">
+      <div class="apartment-photo">
+        <img src="images/Short-c-1.jpg.JPG" alt="Short C apartment interior">
+        <span class="photo-tag">SHORT C</span>
+        <button class="heart-btn" aria-label="Add to favourites">♡</button>
+      </div>
+      <div class="apartment-info">
+        <span class="apartment-type">PATSOLA COLLECTION</span>
+        <h3>Short C</h3>
+        <p>Your own comfortable corner of luxury.</p>
+        <div class="apartment-meta">
+          <span>✦ Premium experience</span>
+          <span>✦ Good vibes</span>
+        </div>
+        <div class="apartment-bottom">
+          <strong>Contact for price</strong>
+          <button class="view-apartment" data-apartment="c">View Apartment ↗</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+  <p class="apartment-note">Select any apartment to explore its photographs and enquire about booking.</p>
+</section>
+
+<section class="amenities-section" id="amenities">
+  <div class="section-heading centered">
+    <span class="eyebrow">THE PATSOLA EXPERIENCE</span>
+    <h2>Everything You Need.<br><em>All in One Place.</em></h2>
+    <p>Enjoy more than accommodation. Enjoy an experience.</p>
+  </div>
+
+  <div class="amenities-grid">
+    <article class="amenity-card">
+      <div class="amenity-icon">♨</div>
+      <h3>Swimming Pool</h3>
+      <p>Take a refreshing break and enjoy the pool.</p>
+    </article>
+
+    <article class="amenity-card">
+      <div class="amenity-icon">♧</div>
+      <h3>Outdoor Grill</h3>
+      <p>Enjoy good food and memorable moments.</p>
+    </article>
+
+    <article class="amenity-card">
+      <div class="amenity-icon">♢</div>
+      <h3>Snooker</h3>
+      <p>Bring some friendly competition to your stay.</p>
+    </article>
+
+    <article class="amenity-card">
+      <div class="amenity-icon">⌘</div>
+      <h3>Entertainment</h3>
+      <p>Enjoy fun activities and quality relaxation.</p>
+    </article>
+
+    <article class="amenity-card">
+      <div class="amenity-icon">⌂</div>
+      <h3>Modern Comfort</h3>
+      <p>Beautiful interiors and comfortable living spaces.</p>
+    </article>
+
+    <article class="amenity-card">
+      <div class="amenity-icon">✧</div>
+      <h3>Community</h3>
+      <p>Relax, connect and enjoy the Patsola atmosphere.</p>
+    </article>
+  </div>
+</section>
+
+<section class="entertainment-section">
+  <div class="entertainment-content">
+    <span class="eyebrow">NOT JUST A PLACE TO SLEEP</span>
+    <h2>Stay. Relax.<br><em>Play. Connect.</em></h2>
+    <p>
+      From relaxing interiors to exciting recreational
+      facilities, discover a place where every moment
+      can become a beautiful memory.
+    </p>
+    <a href="#contact" class="btn btn-primary">Plan Your Visit ↗</a>
+  </div>
+
+  <div class="entertainment-image">
+    <img src="images/Short-c-2.jpg.JPG" alt="Patsola apartment experience">
+    <div class="image-caption">MAKE EVERY STAY SPECIAL</div>
+  </div>
+</section>
+
+<section class="why-section">
+  <div class="section-heading centered">
+    <span class="eyebrow">WHY CHOOSE US</span>
+    <h2>Feel Good About <em>Staying Here.</em></h2>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-item">
+      <span>01</span>
+      <h3>Comfort First</h3>
+      <p>Spaces designed to make you feel relaxed and at home.</p>
+    </div>
+    <div class="why-item">
+      <span>02</span>
+      <h3>Entertainment</h3>
+      <p>Enjoy recreational experiences beyond your apartment.</p>
+    </div>
+    <div class="why-item">
+      <span>03</span>
+      <h3>Easy Enquiries</h3>
+      <p>Reach our team directly to discuss your reservation.</p>
+    </div>
+    <div class="why-item">
+      <span>04</span>
+      <h3>Memorable Stays</h3>
+      <p>Enjoy comfort, connection and good vibes.</p>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">A CLOSER LOOK</span>
+      <h2>Life at <em>Patsola.</em></h2>
+      <p>Explore the spaces waiting to welcome you.</p>
+    </div>
+    <a href="#apartments" class="text-link">EXPLORE STAYS ↗</a>
+  </div>
+
+  <div class="gallery-grid">
+    <button class="gallery-item gallery-large" data-gallery="images/apartment-a-2.jpg.JPG">
+      <img src="images/apartment-a-1.jpg.JPG" alt="Apartment gallery interior">
+      <span>01 / INTERIORS</span>
+    </button>
+    <button class="gallery-item" data-gallery="images/room-b-2.jpg.JPG">
+      <img src="images/room-b-2.jpg.JPG" alt="Room B gallery">
+      <span>02 / COMFORT</span>
+    </button>
+    <button class="gallery-item" data-gallery="images/Short-c-3.jpg.JPG">
+      <img src="images/Short-c-3.jpg.JPG" alt="Short C gallery">
+      <span>03 / LIFESTYLE</span>
+    </button>
+  </div>
+</section>
+
+<section class="testimonials-section">
+  <div class="section-heading centered">
+    <span class="eyebrow">GUEST EXPERIENCES</span>
+    <h2>Moments Worth <em>Remembering.</em></h2>
+    <p>We're looking forward to making your stay special.</p>
+  </div>
+
+  <div class="testimonial-grid">
+    <article class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"A beautiful place to relax, unwind and enjoy quality time."</p>
+      <strong>Our Guest</strong>
+      <small>PATSOLA EXPERIENCE</small>
+    </article>
+    <article class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"The atmosphere, comfort and entertainment make the experience special."</p>
+      <strong>Our Guest</strong>
+      <small>PATSOLA EXPERIENCE</small>
+    </article>
+    <article class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"A lovely space for a memorable getaway."</p>
+      <strong>Our Guest</strong>
+      <small>PATSOLA EXPERIENCE</small>
+    </article>
+  </div>
+</section>
+
+<section class="faq-section">
+  <div class="faq-intro">
+    <span class="eyebrow">NEED TO KNOW?</span>
+    <h2>Frequently Asked <em>Questions.</em></h2>
+    <p>Some helpful information before making your reservation.</p>
+    <a href="https://wa.me/2349013607766" class="text-link">ASK US ON WHATSAPP ↗</a>
+  </div>
+
+  <div class="faq-list">
+    <details class="faq-item">
+      <summary>How can I book an apartment?</summary>
+      <p>Contact our team through WhatsApp to enquire about availability and reservations.</p>
+    </details>
+    <details class="faq-item">
+      <summary>How do I confirm apartment prices?</summary>
+      <p>Send us an enquiry and our team will provide the current rates.</p>
+    </details>
+    <details class="faq-item">
+      <summary>What facilities are available?</summary>
+      <p>Our advertised experiences include a swimming pool, grill, snooker and entertainment facilities. Ask us about availability.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Can I ask about availability before booking?</summary>
+      <p>Yes. Contact our team with your preferred dates and apartment choice.</p>
+    </details>
+    <details class="faq-item">
+      <summary>How do I get more information?</summary>
+      <p>Reach us directly using the WhatsApp contact on this website.</p>
+    </details>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="cta-decoration">P</div>
+  <span class="eyebrow">YOUR NEXT GETAWAY STARTS HERE</span>
+  <h2>Ready for a Little<br><em>Luxury & Good Vibes?</em></h2>
+  <p>Let's make your next stay a memorable one.</p>
+  <a href="https://wa.me/2349013607766?text=Hello%20Patsola%20Apartments%2C%20I%20would%20like%20to%20make%20an%20enquiry." class="btn btn-primary">Enquire & Book Now ↗</a>
+</section>
+
+<section class="contact-section" id="contact">
+  <div>
+    <span class="eyebrow">GET IN TOUCH</span>
+    <h2>Let's Make Your<br><em>Stay Happen.</em></h2>
+    <p>Our team is ready to help you plan your Patsola experience.</p>
+  </div>
+
+  <div class="contact-details">
+    <a href="tel:09013607766">
+      <span>CALL US</span>
+      <strong>09013607766</strong>
+    </a>
+    <a href="https://wa.me/2349013607766">
+      <span>WHATSAPP</span>
+      <strong>Chat With Our Team ↗</strong>
+    </a>
+    <div>
+      <span>LOCATION</span>
+      <strong>Lagos, Nigeria</strong>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-main">
+    <a href="#home" class="brand footer-brand">
+      <span class="brand-icon">P</span>
+      <span>
+        <strong>PATSOLA</strong>
+        <small>APARTMENTS</small>
+      </span>
+    </a>
+
+    <p>Luxury living, modern comfort and good vibes.</p>
+
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#apartments">Apartments</a>
+      <a href="#amenities">Amenities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 PATSOLA APARTMENTS. ALL RIGHTS RESERVED.</span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="apartmentModal" aria-hidden="true">
+  <div class="apartment-modal">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+
+    <div class="modal-gallery">
+      <img id="modalMainImage" src="images/apartment-a-1.jpg.JPG" alt="Selected apartment">
+      <div class="modal-thumbnails" id="modalThumbnails"></div>
+    </div>
+
+    <div class="modal-content">
+      <span class="eyebrow">EXPLORE PATSOLA</span>
+      <h2 id="modalTitle">Apartment A</h2>
+      <p id="modalDescription">Discover your next comfortable stay.</p>
+
+      <div class="modal-facilities" id="modalFacilities"></div>
+
+      <h3>Make an Enquiry</h3>
+      <form id="modalBookingForm">
+        <label for="modalCheckIn">Check-in date</label>
+        <input type="date" id="modalCheckIn" required>
+
+        <label for="modalCheckOut">Check-out date</label>
+        <input type="date" id="modalCheckOut" required>
+
+        <label for="modalGuests">Number of guests</label>
+        <select id="modalGuests">
+          <option value="1">1 Guest</option>
+          <option value="2" selected>2 Guests</option>
+          <option value="3">3 Guests</option>
+          <option value="4">4 Guests</option>
+          <option value="5">5 Guests</option>
+          <option value="6">6 Guests</option>
+        </select>
+
+        <button type="submit" class="btn btn-primary modal-book-btn">
+          Enquire on WhatsApp ↗
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button id="lightboxClose" aria-label="Close gallery">×</button>
+  <img id="lightboxImage" src="images/apartment-a-1.jpg.JPG" alt="Apartment gallery enlarged">
+</div>
+
+<a href="https://wa.me/2349013607766" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+  ☎
+</a>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
