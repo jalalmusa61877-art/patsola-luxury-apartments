@@ -1,0 +1,1 @@
+# patsola-luxury-apartments
